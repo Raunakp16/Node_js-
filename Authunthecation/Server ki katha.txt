@@ -1,0 +1,13 @@
+Server har  baar bhool jata hai ki aap kon ho
+isliye wo har baar koi bhi chota task karne ke liye aapse puchega aap kon hai 
+matlab server  = gajini ka amir khan 
+
+ And to solve this problems we use the concept of cookies and sessions .
+ 
+  
+things to learn 
+1 . cookie kaise set kare 
+2 . bcrypt kaise use karte hai for password encryption and decryption 
+3  . Jwt kya hai and Jwt mein data kaise store kare and bahar nikale 
+
+$2b$10$slmarp41s1jPQeMFK/v.T.itGk4vtESQibPX/nf1JcYAMQ.sGg49e

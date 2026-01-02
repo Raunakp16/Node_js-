@@ -1,0 +1,19 @@
+{
+  "name": "firstproject",
+  "version": "1.0.0",
+  "main": "script.js",
+  "scripts": {
+    "try": "echo \"\u001b[36mRunning tests...\u001b[39m\" && node script.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Raunak",
+  "license": "ISC",
+  "type": "module",
+  "description": "",
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "one-liner-joke": "^1.2.2"
+  }
+}
